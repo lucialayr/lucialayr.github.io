@@ -6,7 +6,7 @@ pagetitle: "Lucia S. Layritz"
 ```{=html}
 <div class="hero">
 
-Hi, I am Lucia and I am a climate impact scientist currently based at UC Berkeley.
+Hi, I am Lucia, a climate impact scientist currently based at UC Berkeley.
 
 &thinsp;
 
