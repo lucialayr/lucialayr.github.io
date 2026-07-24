@@ -14,8 +14,11 @@ My research sits at the intersection of climate impact modeling, fire ecology, a
 
 &thinsp;
 
-I aim to inform strategies for climate adaptation and ecological resilience through my work. I currently collaborate closely with land managers and in U.S. National Parks across the Western US in developing scenario planning tools for climate adaptation and post-fire recovery.
+I aim to inform strategies for climate adaptation and ecological resilience through my work. Currently I collaborate closely with land managers and in U.S. National Parks across the Western US in developing scenario planning tools for climate adaptation and post-fire recovery.
 
+&thinsp;
+
+I strongly believe in open source and open science. The code to reproduce my science is available on [GitHub](https://github.com/lucialayr).
 ```
 
 ### Education
