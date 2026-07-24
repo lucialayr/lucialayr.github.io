@@ -39,11 +39,19 @@ pagetitle: "Software — Lucia S. Layritz"
     <p>Code to reproduce "Disturbances and long transients create illusion of stable states".</p>
   </div>
 
+    <div class="project-card">
+    <p class="lang">R</p>
+    <h3><a href="https://github.com/lucialayr/ethylene_decarbonisation" target="_blank">ethylene_decarbonisation</a></h3>
+    <p>Code reproducing Layritz et al., Applied Energy, 2021. <a href="https://doi.org/10.1016/j.apenergy.2021.117049" target="_blank">doi:10.1016/j.apenergy.2021.117049</a></p>
+  </div>
+
   <div class="project-card">
     <p class="lang">R</p>
     <h3><a href="https://github.com/lucialayr/TidyTuesday" target="_blank">TidyTuesday</a></h3>
     <p>A collection of data visualisations made for the weekly #TidyTuesday challenge in R.</p>
   </div>
+
+
 
 </div>
 ```

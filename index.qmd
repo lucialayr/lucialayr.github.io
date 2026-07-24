@@ -10,15 +10,15 @@ Hi, I am Lucia, a climate impact scientist currently based at UC Berkeley.
 
 &thinsp;
 
-My research sits at the intersection of climate impact modeling, fire ecology, and stochastic systems. I work with and develop numerical models of varying complexity, which I supplement with observational records from long-term monitoring and field campaigns as well as satellite data.   My work spans a wide range of geographies, mostly boreal, mediterranean and arid ecosystems 
+My research sits at the intersection of climate impact modeling, fire ecology, and stochastic systems. I develop and work with numerical models of varying complexity, combining them with observational records from long-term monitoring, field campaigns, and satellite data. My work spans a wide range of geographies, focusing on boreal, Mediterranean, and arid ecosystems.
 
 &thinsp;
 
-I aim to inform strategies for climate adaptation and ecological resilience through my work. Currently I collaborate closely with land managers and in U.S. National Parks across the Western US in developing scenario planning tools for climate adaptation and post-fire recovery.
+I aim to inform strategies for climate adaptation and ecological resilience. To this end, I collaborate closely with land managers in U.S. National Parks across the Western US, developing scenario planning tools for post-fire recovery and climate adaptation.
 
 &thinsp;
 
-I strongly believe in open source and open science. The code to reproduce my science is available on [GitHub](https://github.com/lucialayr).
+I strongly believe in open source and open science. The code to reproduce my work is available on [GitHub](https://github.com/lucialayr).
 ```
 
 ### Education
