@@ -1,28 +1,83 @@
 ---
 title: ""
 pagetitle: "Lucia S. Layritz"
+include-after-body: assets/js/bio-float.html
 ---
 
-```{=html}
-<div class="hero">
+<!--
+  HOW TO EDIT THIS PAGE
+  - Portrait: change the image path in the {.intro-photo} block.
+  - Illustration in the bio: the image marked {.intro-float} sits in the
+    bottom-right corner of the {.bio} block and the text wraps around it.
+  - Selected papers: copy one ::: {.featured-paper} ... ::: block and edit it.
+-->
 
-Hi, I am Lucia, a climate impact scientist currently based at UC Berkeley.
+:::: {.intro}
 
-&thinsp;
+::: {.intro-photo}
+![](assets/images/general/portrait.jpg){fig-alt="Portrait of Lucia S. Layritz"}
+:::
 
-My research sits at the intersection of climate impact modeling, fire ecology, and stochastic systems. I develop and work with numerical models of varying complexity, combining them with observational records from long-term monitoring, field campaigns, and satellite data. My work spans a wide range of geographies, focusing on boreal, Mediterranean, and arid ecosystems.
+::: {.intro-text}
+# Lucia S. Layritz
 
-&thinsp;
+[Climate impact scientist · UC Berkeley]{.intro-role}
 
-I aim to inform strategies for climate adaptation and ecological resilience. To this end, I collaborate closely with land managers in U.S. National Parks across the Western US, developing scenario planning tools for post-fire recovery and climate adaptation.
 
-&thinsp;
+::: {.bio}
+![](assets/images/comms/Abb2.9.png){.intro-float fig-alt="Illustration of a climate model grid"}
 
-I strongly believe in open source and open science. The code to reproduce my work is available on [GitHub](https://github.com/lucialayr).
-```
+I am a postdoctoral researcher at the [Eric and Wendy Schmidt Center for Data Science & Environment](https://dse.berkeley.edu/){target="_blank"} and UC Berkeley's [Department of Environmental Science, Policy, and Management](https://ourenvironment.berkeley.edu/){target="_blank"}, working with [Carl Boettiger](https://www.carlboettiger.info/){target="_blank"}.
 
-### Education
+My research sits at the interaction of **climate impact modeling**, **extreme event statistics** and **science-to-policy** for natural hazard management. I build numerical models of varying complexity, from the dynamic vegetation model LPJ-GUESS to low-dimensional stochastic models, and combine them with long-term monitoring, field and satellite data. Together with land managers at the [U.S. National Park Service](https://www.nps.gov/){target="_blank"}, I develop scenario-planning tools for post-fire recovery and climate adaptation.
 
-- **PhD** Life Science *Technical University of Munich*
-- **MSc** Complex Systems Modelling *King's College London, UK*
-- **MSc** Environmental Science and Engineering *Technical University of Berlin, Germany*
+I did my PhD at the [Technical University of Munich](https://www.tum.de/en/){target="_blank"} in the [Land Surface–Atmosphere Interactions](https://www.lsai.wzw.tum.de/){target="_blank"} group of Anja Rammig. I am also Editor-in-Chief of the [EGU Biogeosciences blog](https://blogs.egu.eu/divisions/bg/){target="_blank"} and co-author of the popular science book *Klimamodellierung verstehen* (Springer Nature, 2026). I strongly believe in open source and open science.
+:::
+
+::: {.intro-links}
+[<i class="bi bi-envelope"></i>Email](mailto:lucialayr@berkeley.edu)
+[<i class="bi bi-mortarboard"></i>Google Scholar](https://scholar.google.com/citations?user=cACc1A4AAAAJ){target="_blank"}
+[<i class="bi bi-github"></i>GitHub](https://github.com/lucialayr){target="_blank"}
+[<i class="bi bi-linkedin"></i>LinkedIn](https://www.linkedin.com/in/lucialayr/){target="_blank"}
+:::
+:::
+
+::::
+
+## Selected papers
+
+::: {.featured-paper}
+[PNAS · 2026]{.fp-venue}
+
+**[Apparent bistability masks resilience in the boreal forest](https://doi.org/10.1073/pnas.2621377123){target="_blank"}**\
+[**Layritz, L. S.**, Boettiger, C., Pavlyukevich, I., Kuehn, C., Rammig, A.]{.fp-authors}
+:::
+
+::: {.featured-paper}
+[JGR Biogeosciences · 2026]{.fp-venue}
+
+**[Warming drives large-scale shifts in post-disturbance vegetation dynamics and expansion of deciduous trees in the boreal forest in a dynamic vegetation model](https://doi.org/10.1029/2025JG009176){target="_blank"}**\
+[**Layritz, L. S.**, Anand, M., Kim, J. E., Meyer, B. F., Gregor, K., Pugh, T. A. M., Boettiger, C., Buras, A., Rammig, A.]{.fp-authors}
+:::
+
+::: {.featured-paper}
+[Scientific Reports · 2025]{.fp-venue}
+
+**[Early warning signs for tipping points in systems with non-Gaussian α-stable noise](https://doi.org/10.1038/s41598-025-88659-0){target="_blank"}**\
+[**Layritz, L. S.**, Rammig, A., Pavlyukevich, I., Kuehn, C.]{.fp-authors}
+:::
+
+::: {.featured-paper}
+[Biogeosciences · 2025]{.fp-venue}
+
+**[Disentangling future effects of climate change and forest disturbance on vegetation composition and land-surface properties of the boreal forest](https://doi.org/10.5194/bg-22-3635-2025){target="_blank"}**\
+[**Layritz, L. S.**, Gregor, K., Krause, A., Kruse, S., Meyer, B. F., Pugh, T. A. M., Rammig, A.]{.fp-authors}
+:::
+
+[All publications →](science.qmd#publications){.more-link}
+
+## Education
+
+- **PhD**, Land Surface–Atmosphere Interactions, *Technical University of Munich, Germany*
+- **MSc** Complex Systems Modelling, *King's College London, UK*
+- **MSc** Environmental Science and Engineering, *Technical University of Berlin, Germany*

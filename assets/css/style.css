@@ -440,3 +440,157 @@ a:hover { border-bottom-color: var(--accent); opacity: 0.75; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
   .project-grid { grid-template-columns: 1fr; }
 }
+
+/* ---- INTRO (index page): portrait + bio ---- */
+.intro {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+  padding: 1rem 0 2.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.intro-photo p { margin: 0; }
+
+.intro-photo img,
+.portrait-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.portrait-placeholder {
+  background: #e8e8e8;
+  color: #999;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.portrait-placeholder p { margin: 0; }
+
+.intro-text h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin: 0 0 0.2rem;
+}
+
+.intro-role {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+.intro-text p { font-size: 1rem; }
+
+.intro-links p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  margin: 1.2rem 0 0;
+  font-size: 0.9rem;
+}
+.intro-links a { color: #1a1a1a; border-bottom: none; }
+.intro-links a:hover { color: var(--accent); opacity: 1; }
+.intro-links .bi { margin-right: 0.35rem; color: var(--accent); }
+
+@media (max-width: 640px) {
+  .intro { grid-template-columns: 1fr; gap: 1.5rem; }
+  .intro-photo { max-width: 170px; }
+  .intro-text h1 { font-size: 1.8rem; }
+}
+
+/* ---- SELECTED PAPERS (index page) ---- */
+.featured-paper {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #ebebeb;
+}
+.featured-paper p { margin: 0 0 0.3rem; line-height: 1.55; }
+
+.fp-venue {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-weight: 500;
+}
+.fp-authors { font-size: 0.86rem; color: #777; }
+.fp-summary { font-size: 0.95rem; color: #333; }
+
+.more-link {
+  display: inline-block;
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+}
+
+/* ---- RESEARCH THEMES (science page) ---- */
+/* Image left, text right on wide screens; stacked on phones. */
+.page-header .category { display: block; }
+
+.theme {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1.75rem;
+  align-items: start;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.theme-media p { margin: 0; }
+.theme-media img,
+.theme-media .img-placeholder {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.theme-media img { display: block; }
+.img-placeholder p { margin: 0; }
+
+.theme-body h3 { margin-top: 0; }
+.theme-body p { font-size: 0.97rem; }
+.theme-related { font-size: 0.85rem; color: #777; }
+
+@media (max-width: 640px) {
+  .theme { grid-template-columns: 1fr; gap: 1rem; }
+}
+
+/* ---- COLLAPSIBLE LISTS (e.g. conference contributions) ---- */
+details summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+details li { font-size: 0.92rem; margin-bottom: 0.5rem; }
+
+/* illustration anchored bottom-right in the bio, text wraps around it (landing page).
+   assets/js/bio-float.html sizes a zero-width spacer so the image bottom lines up
+   with the last line of text. Without JS the image simply sits top-right. */
+.bio { width: 100%; }
+.bio::after { content: ""; display: block; clear: both; }
+.bio-spacer { float: right; width: 0; }
+.bio img.intro-float {
+  float: right;
+  clear: right;
+  width: min(300px, 58%);
+  margin: 0.6rem 0 0 1.4rem;
+}
+.bio > p:last-of-type { margin-bottom: 0; }
+/* below ~900px the column is too narrow to wrap text: show the image under the text */
+@media (max-width: 900px) {
+  .bio { display: flex; flex-direction: column; }
+  .bio > p:first-of-type { order: 99; margin: 1rem 0 0; }
+  .bio > p:last-of-type { margin-bottom: 1rem; }
+  .bio img.intro-float { float: none; width: 100%; max-width: 420px; margin: 0; }
+}
+
+/* add {.contain} to a theme image to show it uncropped (good for figures) */
+.theme-media img.contain { object-fit: contain; background: #fff; }

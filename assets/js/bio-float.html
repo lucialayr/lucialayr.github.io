@@ -1,0 +1,37 @@
+<script>
+/* Aligns the bottom of the bio illustration (.bio img.intro-float) with the
+   last line of the bio text, so the text wraps around it at the bottom right.
+   A zero-width floated spacer above the image is resized until they line up. */
+(function () {
+  var bio = document.querySelector('.bio');
+  var img = bio && bio.querySelector('img.intro-float');
+  if (!img) return;
+  var spacer = document.createElement('div');
+  spacer.className = 'bio-spacer';
+  bio.insertBefore(spacer, bio.firstChild);
+
+  function align() {
+    spacer.style.height = '0px';
+    if (getComputedStyle(img).float === 'none') return; // narrow screens: image below text
+    var paras = bio.querySelectorAll(':scope > p');
+    var last = paras[paras.length - 1];
+    var mt = parseFloat(getComputedStyle(img).marginTop) || 0;
+    // gap(h) = text bottom minus image bottom when the spacer is h px tall.
+    function gap(h) {
+      spacer.style.height = h + 'px';
+      var top = bio.getBoundingClientRect().top;
+      return (last.getBoundingClientRect().bottom - top) - (h + mt + img.offsetHeight);
+    }
+    // Binary search for the lowest image position that does not stick out below the text.
+    var lo = 0, hi = Math.max(0, gap(0));
+    for (var i = 0; i < 14; i++) {
+      var mid = (lo + hi) / 2;
+      if (gap(mid) >= 0) lo = mid; else hi = mid;
+    }
+    gap(lo);
+  }
+  if (img.complete) align(); else img.addEventListener('load', align);
+  window.addEventListener('resize', align);
+  if (document.fonts) document.fonts.ready.then(align);
+})();
+</script>

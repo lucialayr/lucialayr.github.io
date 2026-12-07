@@ -1,34 +1,118 @@
 ---
-title: "Research"
+title: ""
 pagetitle: "Science — Lucia S. Layritz"
 ---
 
+<!--
+  HOW TO EDIT THIS PAGE
+  - Research themes: each theme is one :::: {.theme} block (image + text).
+    Swap an image by changing its path; replace a grey placeholder box
+    (::: {.img-placeholder} ... :::) with ![](assets/images/...){fig-alt="..."}.
+    Write as much text as you like: on phones image and text stack vertically.
+  - New publication: copy a "- " bullet in the right section below.
+-->
 
-My research explores how shifting climates impact disturbance regimes and ecosystems recover after disturbances. I work with both the Dynamic Vegetation Model LPJ-GUESS and low-dimensional stochastic models, as well as observational data from field campaigns and satellites. My work combines fundamental theoretical questions, for example regarding uncertainty propagation in stochastic systems, with highly applied collaborations with land managers such as the U.S. National Park Service. 
+::: {.page-header}
+[Science]{.category}
 
-### In Review/ Submitted
+# Research
 
-- Pottinger, A. S., Gondek, N., **Layritz, L. S.**, Zomer, M. A., Graver, N., Anderson-You, A., and Weltman-Fahs, M. *Josh: Efficient, Portable, and Scalable Cross-Disciplinary Vegetation Modeling via Domain-Specific Language.* 2026
 
-- **Layritz, L. S.**, Boettiger, C., Pavlyukevich, I., Kuehn, C., Rammig, A. *Apparent Bistability Masks Resilience in the Boreal Forest.* 2026
+## Research themes
 
-### In press
+:::: {.theme}
+::: {.theme-media}
+![](assets/images/general/2607_SantaRosa_Deerweed_burned.JPG){fig-alt="Deerweed regrowing in a burned landscape"}
+:::
 
-- **Layritz, L. S.**, Anand, M., Kim, J. E., Meyer, B. F., Gregor, K., Pugh, T. A. M., Boettiger, C., Buras, A., Rammig, A. *Warming drives large-scale shifts in post-disturbance vegetation dynamics and expansion of deciduous trees in the boreal forest in a dynamic vegetation model*. 2026. JGR Biogeosciences.
+::: {.theme-body}
+### Climate impact modeling
 
-- Ellerhoff, B. & **Layritz, L. S.** *Klimamodellierung verstehen* (Understanding Climate Modeling). Book. 2026. Springer Nature.
+I use process-based models of varying complexity to understand how climate extremes translate into impacts on the land surface. In my PhD, I used the dynamic vegetation model LPJ-GUESS to project how boreal forests respond to warming and disturbance, and what that means for the carbon cycle and land-surface properties. More recently I co-develop *Josh*, a domain-specific language that makes vegetation modeling accessible across disciplines.
+:::
+::::
 
-### Published
+:::: {.theme}
+::: {.theme-media}
+![](assets/images/general/science_policy.JPG){fig-alt="Science-to-policy"}
+:::
 
-- **Layritz, L. S.**, Gregor, K., Krause, A., Kruse, S., Meyer, B. F., Pugh, T., Rammig, A. *Disentangling future effects of climate change and forest disturbance on vegetation composition and land-surface properties of the boreal forest*. 2025. Biogeosciences. [https://doi.org/10.5194/bg-22-3635-2025](https://doi.org/10.5194/bg-22-3635-2025)
+::: {.theme-body}
+### Science-to-policy
 
-- **Layritz, L. S.**, Rammig, A., Pavlyukevich, I., Kuehn, C. *Early warning signs for tipping points in systems with non-Gaussian-stable noise*. 2025. Scientific Reports. [https://doi.org/10.1038/s41598-025-88659-0](https://doi.org/10.1038/s41598-025-88659-0)
+I work on removing barriers between science and practice through data science and human-centered design. I currently build decision-support tools with the U.S. National Park Service, using a storyline approach for downscaled CMIP6 data and stochastic modeling to explore pathways for post-fire management and climate adaptation.
+:::
+::::
 
-- Meyer, B. F., Buras, A., Gregor, K., **Layritz, L. S.**, Principe, A., Kreyling, J., Rammig, A., Zang, C. S. *Frost matters: Incorporating late-spring frost in a dynamic vegetation model regulates regional productivity dynamics in European beech forests*. 2024. Biogeosciences. [https://doi.org/10.5194/bg-21-1355-2024](https://doi.org/10.5194/bg-21-1355-2024)
+:::: {.theme}
+::: {.theme-media}
+![](assets/images/general/extreme_event.jpg){.contain fig-alt="Extreme event"}
+:::
 
-- Krause, A., Papastefanou, P., Gregor, K., **Layritz, L. S.**, Zang, C. S., Buras, A., Li, X., Xiao, J., Rammig, A. *Quantifying the impacts of land cover change on gross primary productivity globally*. 2022. Scientific Reports. [https://doi.org/10.1038/s41598-022-23120-0](https://doi.org/10.1038/s41598-022-23120-0)
+::: {.theme-body}
+### Extreme event statistics
 
-- **Layritz, L. S.**, Dolganova, I., Finkbeiner, M., Luderer, G., Penteado, A. T., Ueckerdt, F., Repke, J. *The potential of direct steam cracker electrification and carbon capture & utilization via oxidative coupling of methane as decarbonization strategies for ethylene production*. 2021. Applied Energy. [https://doi.org/10.1016/j.apenergy.2021.117049](https://doi.org/10.1016/j.apenergy.2021.117049)
+Fires, droughts and storms are rare, high-impact events. In my PhD, I have developed new methods and frameworks to conceptualise such events through heavy-tailed noise distribution. More specifically I studied how stochastic systems driven by α-stable (jump) noise impact methods to detect and forecast tipping points in ecological systems.
+:::
+::::
 
+## Publications {#publications}
+
+### Peer-reviewed articles
+
+- **Layritz, L. S.**, Boettiger, C., Pavlyukevich, I., Kuehn, C., Rammig, A. *Apparent bistability masks resilience in the boreal forest.* 2026. Proceedings of the National Academy of Sciences 123(49), e2621377123. [https://doi.org/10.1073/pnas.2621377123](https://doi.org/10.1073/pnas.2621377123){target="_blank"}
+
+- **Layritz, L. S.**, Anand, M., Kim, J. E., Meyer, B. F., Gregor, K., Pugh, T. A. M., Boettiger, C., Buras, A., Rammig, A. *Warming drives large-scale shifts in post-disturbance vegetation dynamics and expansion of deciduous trees in the boreal forest in a dynamic vegetation model.* 2026. JGR Biogeosciences 131(8), e2025JG009176. [https://doi.org/10.1029/2025JG009176](https://doi.org/10.1029/2025JG009176){target="_blank"}
+
+<!-- TODO: add journal, volume and DOI for the Josh paper -->
+- Pottinger, A. S., Gondek, N., **Layritz, L. S.**, Zomer, M. A., Graver, N., Anderson-You, A., Weltman-Fahs, M. *Josh: Efficient, Portable, and Scalable Cross-Disciplinary Vegetation Modeling via Domain-Specific Language.* 2026.
+
+- **Layritz, L. S.**, Gregor, K., Krause, A., Kruse, S., Meyer, B. F., Pugh, T. A. M., Rammig, A. *Disentangling future effects of climate change and forest disturbance on vegetation composition and land-surface properties of the boreal forest.* 2025. Biogeosciences 22(14), 3635–3660. [https://doi.org/10.5194/bg-22-3635-2025](https://doi.org/10.5194/bg-22-3635-2025){target="_blank"}
+
+- **Layritz, L. S.**, Rammig, A., Pavlyukevich, I., Kuehn, C. *Early warning signs for tipping points in systems with non-Gaussian α-stable noise.* 2025. Scientific Reports 15, 13758. [https://doi.org/10.1038/s41598-025-88659-0](https://doi.org/10.1038/s41598-025-88659-0){target="_blank"}
+
+- Meyer, B. F., Buras, A., Gregor, K., **Layritz, L. S.**, Principe, A., Kreyling, J., Rammig, A., Zang, C. S. *Frost matters: Incorporating late-spring frost into a dynamic vegetation model regulates regional productivity dynamics in European beech forests.* 2024. Biogeosciences 21(5), 1355–1370. [https://doi.org/10.5194/bg-21-1355-2024](https://doi.org/10.5194/bg-21-1355-2024){target="_blank"}
+
+- Krause, A., Papastefanou, P., Gregor, K., **Layritz, L. S.**, Zang, C. S., Buras, A., Li, X., Xiao, J., Rammig, A. *Quantifying the impacts of land cover change on gross primary productivity globally.* 2022. Scientific Reports 12, 18398. [https://doi.org/10.1038/s41598-022-23120-0](https://doi.org/10.1038/s41598-022-23120-0){target="_blank"}
+
+- **Layritz, L. S.**, Dolganova, I., Finkbeiner, M., Luderer, G., Penteado, A. T., Ueckerdt, F., Repke, J. *The potential of direct steam cracker electrification and carbon capture & utilization via oxidative coupling of methane as decarbonization strategies for ethylene production.* 2021. Applied Energy 296, 117049. [https://doi.org/10.1016/j.apenergy.2021.117049](https://doi.org/10.1016/j.apenergy.2021.117049){target="_blank"}
+
+### Book
+
+- Ellerhoff, B. & **Layritz, L. S.** *Klimamodellierung verstehen* (Understanding Climate Modeling). 2026. Springer Nature.
+
+### Thesis
+
+<!-- TODO: complete the dissertation title (Google Scholar truncates it) and add a link -->
+- **Layritz, L. S.** *Disturbances in the evergreen boreal forest and their impact on 21st-century vegetation and climate dynamics – A …* PhD dissertation, Technical University of Munich, 2025.
+
+### Reports
+
+- Masoumi, H., Gouda, A. A., **Layritz, L.**, Stendera, P., Matta, C., Tabbakh, H., et al. *Urban Travel Behavior in Large Cities of MENA Region: Survey Results of Cairo, Istanbul, and Tehran.* 2018. Center for Technology and Society, TU Berlin.
+
+### Conference contributions
+
+<details>
+<summary>Show all talks and posters</summary>
+
+<!-- TODO: four titles below end in "…" because Google Scholar truncates them; please complete -->
+
+- **Layritz, L. S.**, Zomer, M., le Bruyn, M., Pottinger, A. S., Gondek, N., Steen, M. K., et al. *Removing barriers to science-informed decision-making through data science and human-centered design.* EGU General Assembly 2026.
+- **Layritz, L. S.**, Zomer, M., Graver, N., Gondek, N., Anderson-You, A., Pottinger, A. S., Weltman-Fahs, M., Boettiger, C. *Integrating future climate projections into post-fire management: A stochastic decision-support toolbox for adaptation in …* EGU General Assembly 2026, [EGU26-9645](https://meetingorganizer.copernicus.org/EGU26/EGU26-9645.html){target="_blank"}.
+- Rammig, A., **Layritz, L.**, Meyer, B., Gregor, K., Ferreira, V., Wang, Y., Buras, A. *Forest responses to extreme events: Insights from remote sensing and process-based modelling.* EGU General Assembly 2026.
+- **Layritz, L.**, Anand, M., Kim, J. E., Gregor, K., Meyer, B. F., Kruse, S., Krause, A., et al. *Assessing the Role of Post-Disturbance Recovery in 21st-Century Boreal Forest Vegetation and Carbon Dynamics Using a …* AGU Fall Meeting 2025, B21A-03.
+- Pottinger, A. S., Gondek, N., **Layritz, L. S.**, Zomer, M. A., Graver, N., Anderson-You, A., et al. *Josh: Inclusive Cross-Disciplinary Vegetation Modeling via Domain-Specific Language, Scaling from No-Install Prototyping …* AGU Fall Meeting 2025, IN33E-0398.
+- Gondek, N., **Layritz, L. S.**, Zomer, M. A., Pottinger, A., Anderson-You, A., Graver, N., et al. *Integrating Remote Sensing Fire Severity Assessment with Stochastic Vegetation Modeling – a Post-Fire Management Decision …* AGU Fall Meeting 2025, IN21A-07.
+- **Layritz, L. S.**, Majdalani, G., Zomer, M. A., Ermitão, T., Bastos, A., Boettiger, C. *Post-fire recovery and the role of armed conflict in the Eastern Mediterranean – A case study in Lebanon.* EGU General Assembly 2025, EGU25-12231.
+- **Layritz, L. S.**, Gregor, K., Krause, A., Kruse, S., Meyer, B., Pugh, T. A. M., Boettiger, C., et al. *Post-Disturbance Recovery Shifts in Boreal Evergreen Landscapes: Impacts on Carbon Dynamics and Land Surface Properties.* EGU General Assembly 2024, EGU24-10400.
+- **Layritz, L. S.** *'Almost Surely' – Exploring the potential of (video) art to communicate probabilities and climate risk.* EGU General Assembly 2024, EGU24-10516.
+- Buras, A., Meyer, B., Gregor, K., **Layritz, L.**, Jevšenak, J., Zang, C., Rammig, A. *Accelerated drought-induced resilience decline across European forests.* EGU General Assembly 2024, EGU24-9950.
+- **Layritz, L.**, Gregor, K., Krause, A., Kruse, S., Meyer, B. F., Pugh, T., Rammig, A. *Interaction effects between Climate Change and Disturbances drive long-lasting Perturbations of Land Surface Properties.* AGU Fall Meeting 2023.
+- **Layritz, L.**, Rammig, A., Kuehn, C. *Early warning signs of critical transitions – the α-stable case.* SIAM Conference on Applications of Dynamical Systems 2023.
+- **Layritz, L. S.**, Neupane, P., Rammig, A. *The contribution of stochastic vegetation dynamics to overall model uncertainty of the global carbon sink.* EGU General Assembly 2023, EGU23-9078.
+- **Layritz, L. S.**, Gregor, K., Krause, A., Meyer, B., Pugh, T. A. M., Rammig, A. *Interaction effects of climate change and disturbance regimes on high latitude forest dynamics.* EGU General Assembly 2022, EGU22-10096.
+- Krause, A., Papastefanou, P., Gregor, K., **Layritz, L.**, Zang, C. S., Buras, A., Li, X., et al. *How land cover changes affect ecosystem productivity.* EGU General Assembly 2022, EGU22-10157.
+
+</details>
 
 [Google Scholar →](https://scholar.google.com/citations?user=cACc1A4AAAAJ){target="_blank"}
