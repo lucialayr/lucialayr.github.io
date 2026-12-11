@@ -7,6 +7,10 @@ project:
 
 website:
   title: "Lucia S. Layritz"
+  site-url: https://lucialayr.github.io
+  description: "Lucia S. Layritz, climate impact scientist at UC Berkeley: research on climate impact modeling, extreme event statistics and science-to-policy, plus writing, data visualisation and photography."
+  open-graph: true
+  twitter-card: true
   favicon: assets/images/favicon.png
   navbar:
     left:
@@ -39,6 +43,9 @@ format:
       - cosmo
       - assets/css/theme.scss
     css: assets/css/style.css
+    include-in-header:
+      - text: |
+          <meta name="google-site-verification" content="98aNOH2KXh8tvF-6G_7OEsgKtHhtslUkcCiJwvCBe1Q" />
     toc: false
     page-layout: full
     grid:

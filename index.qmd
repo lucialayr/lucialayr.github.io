@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "Lucia S. Layritz"
+description: "Lucia S. Layritz is a climate impact scientist at UC Berkeley working on climate impact modeling, extreme event statistics and science-to-policy for natural hazard management."
 include-after-body: assets/js/bio-float.html
 ---
 
